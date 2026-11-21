@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Fork Chamber of Commerce | Home</title>
+    <meta name="description" content="Welcome to the American Fork Chamber of Commerce. Explore local events, weather, businesses, and community opportunities.">
+    <meta name="author" content="Adrian Bello">
+    <meta property="og:title" content="American Fork Chamber of Commerce | Home">
+    <meta property="og:description" content="Discover local businesses, events, and opportunities in American Fork, Utah.">
+    <meta property="og:url" content="https://belloadrian778.github.io/wdd231/chamber/index.html">
+    <meta property="og:image" content="https://belloadrian778.github.io/wdd231/chamber/images/american-fork.webp">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <script src="scripts/home.js" type="module"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+    
+</head>
+<body>
+    <header>
+    <img src="images/favicon.png" alt="American Fork Chamber of Commerce logo" width="64" height="64">
+    <span>American Fork Chamber of Commerce</span>
+</header>
+
+<button id="menu-button" type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav">
+    ☰
+</button>
+
+<nav id="main-nav">
+    <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="discover.html">Discover</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h1>Welcome to American Fork</h1>
+
+    <section class="hero">
+        <h2>Discover Our Community</h2>
+        <img src="images/american-fork.webp"
+             alt="Scenic view of American Fork, Utah"
+             width="1200"
+             height="600">
+        <a href="join.html" class="join-button">Join the Chamber</a>
+    </section>
+
+    <div class="home-content">
+        <section class="events">
+            <h2>Current Events</h2>
+            <h3>Community Networking Event</h3>
+            <p>Connect with local business owners and discover new opportunities in American Fork.</p>
+            <p>Check back for upcoming community events and announcements.</p>
+        </section>
+
+        <section class="weather">
+            <h2>Current Weather</h2>
+            <p id="current-temp">Loading temperature...</p>
+            <p id="weather-description">Loading conditions...</p>
+        </section>
+
+        <section class="forecast">
+            <h2>3-Day Weather Forecast</h2>
+            <div id="forecast-data">
+                <p>Loading forecast...</p>
+            </div>
+        </section>
+    </div>
+
+    <section class="spotlights">
+        <h2>Featured Businesses</h2>
+        <div id="spotlight-cards"></div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-contact">
+        <h2>American Fork Chamber of Commerce</h2>
+        <p>American Fork, Utah, USA</p>
+        <p>Email: info@example.com</p>
+    </div>
+
+    <div class="footer-info">
+        <p>WDD 231 | Adrian Bello</p>
+        <p>&copy; <span id="currentyear"></span> American Fork Chamber of Commerce</p>
+        <p id="lastModified"></p>
+    </div>
+</footer>
+
+</body>
+</html>

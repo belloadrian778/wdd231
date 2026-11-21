@@ -209,3 +209,84 @@ footer p {
 #lastModified {
     color: #facc15;
 }
+/* Home Page */
+
+.hero {
+    position: relative;
+    margin: 1rem 0;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.join-button {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #123c5a;
+    color: white;
+    padding: 0.8rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.join-button:hover,
+.join-button:focus-visible {
+    background-color: #245b7a;
+    color: white;
+}
+
+.home-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.events,
+.weather,
+.forecast {
+    background-color: #ffffff;
+    padding: 1rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.spotlights {
+    margin: 2rem 0;
+}
+
+#spotlight-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.spotlight-card {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.spotlight-card img {
+    display: block;
+    max-width: 150px;
+    height: 100px;
+    object-fit: contain;
+    margin: 1rem auto;
+}
+
+.spotlight-card a {
+    color: #123c5a;
+    font-weight: bold;
+}
+
+.spotlight-card a:hover {
+    text-decoration: underline;
+}
