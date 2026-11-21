@@ -58,8 +58,3 @@ footer .footer-info {
 #spotlight-cards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-
-.hero img {
-    max-height: 450px;
-    object-fit: cover;
-}
