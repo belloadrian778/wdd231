@@ -265,3 +265,14 @@ footer p {
     display: grid;
     gap: 1rem;
 }
+/* Home Page - Desktop Layout */
+
+@media (min-width: 768px) {
+    .home-content {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+    #spotlight-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}

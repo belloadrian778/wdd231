@@ -49,12 +49,3 @@ footer .footer-info {
     border-top: none;
     text-align: right;
 }
-/* Home Page - Larger Screens */
-
-.home-content {
-    grid-template-columns: 2fr 1fr 1fr;
-}
-
-#spotlight-cards {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
