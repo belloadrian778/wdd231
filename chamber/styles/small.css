@@ -349,6 +349,7 @@ footer p {
     border-radius: 15px 0;
     text-align: center;
     box-shadow: 0 2px 8px #00000015;
+    animation: card-entrance 0.8s ease-out both;
 }
 
 .membership-card h3 {
@@ -408,10 +409,6 @@ dialog li {
         opacity: 1;
         transform: translateY(0);
     }
-}
-
-.membership-card {
-    animation: card-entrance 0.8s ease-out both;
 }
 
 .membership-card:nth-of-type(2) {
