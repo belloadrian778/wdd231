@@ -49,3 +49,10 @@ footer .footer-info {
     border-top: none;
     text-align: right;
 }
+/* Join Page Desktop Layout */
+
+.join-container {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+    gap: 30px;
+}

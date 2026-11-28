@@ -276,3 +276,195 @@ footer p {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
+
+/* Join Page */
+
+.join-container {
+    display: grid;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.application {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.application form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.application label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.application input,
+.application select,
+.application textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #64748b;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.application textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.application input[type="submit"] {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.application input[type="submit"]:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Membership Cards */
+
+.membership-levels {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.membership-card {
+    background-color: white;
+    padding: 25px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.membership-card h3 {
+    margin: 0 0 15px;
+}
+
+.membership-card button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.membership-card button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Membership Modals */
+
+dialog {
+    width: 90%;
+    max-width: 450px;
+    padding: 25px;
+    border: none;
+    border-radius: 12px;
+    color: var(--text-color);
+    box-shadow: 0 5px 20px #00000030;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+dialog li {
+    margin-bottom: 10px;
+}
+
+.close-modal {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Membership Card Animation */
+
+@keyframes card-entrance {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.membership-card {
+    animation: card-entrance 0.8s ease-out both;
+}
+
+.membership-card:nth-of-type(2) {
+    animation-delay: 0.2s;
+}
+
+.membership-card:nth-of-type(3) {
+    animation-delay: 0.4s;
+}
+
+.membership-card:nth-of-type(4) {
+    animation-delay: 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+    }
+}
+
+/* Thank You Page */
+
+.confirmation {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000015;
+    margin-bottom: 30px;
+    overflow-wrap: anywhere;
+}
+
+.confirmation h2 {
+    color: var(--primary-color);
+}
+
+.confirmation span {
+    font-weight: bold;
+}
+
+.confirmation p {
+    line-height: 1.6;
+}
+
+.confirmation a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.confirmation a:hover {
+    background-color: var(--secondary-color);
+}

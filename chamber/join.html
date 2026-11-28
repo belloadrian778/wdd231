@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>American Fork Chamber of Commerce | Join</title>
+    <meta name="description" content="Join the American Fork Chamber of Commerce and explore membership opportunities and benefits for your business.">
+    <meta name="author" content="Adrian Bello">
+
+    <meta property="og:title" content="Join the American Fork Chamber of Commerce">
+    <meta property="og:description" content="Explore membership benefits and join the American Fork Chamber of Commerce.">
+    <meta property="og:url" content="https://belloadrian778.github.io/wdd231/chamber/join.html">
+    <meta property="og:image" content="https://belloadrian778.github.io/wdd231/chamber/images/favicon.png">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <script src="scripts/join.js" type="module"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+</head>
+<body>
+    <header>
+    <img src="images/favicon.png" alt="American Fork Chamber of Commerce logo" width="64" height="64">
+    <span>American Fork Chamber of Commerce</span>
+</header>
+
+<button id="menu-button" type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav">
+    ☰
+</button>
+
+<nav id="main-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html" aria-current="page">Join</a></li>
+        <li><a href="discover.html">Discover</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h1>Join the Chamber</h1>
+
+    <div class="join-container">
+        <section class="application">
+            <h2>Membership Application</h2>
+
+            <form method="get" action="thankyou.html">
+
+                <label>
+                    First Name
+                    <input type="text" name="firstname"
+                        title="Enter your first name"
+                        autocomplete="given-name" required>
+                </label>
+
+                <label>
+                    Last Name
+                    <input type="text" name="lastname"
+                        title="Enter your last name"
+                        autocomplete="family-name" required>
+                </label>
+                <label>
+                    Organizational Title
+                    <input type="text" name="organizationtitle"
+                        title="Enter your organizational title"
+                        autocomplete="organization-title"
+                        pattern="[A-Za-z\s\-]{7,}">
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email" name="email"
+                        title="Enter your email address"
+                        autocomplete="email"
+                        placeholder="example@email.com" required>
+                </label>
+
+                <label>
+                    Mobile Phone
+                    <input type="tel" name="phone"
+                        title="Enter your mobile phone number"
+                        autocomplete="tel" required>
+                </label>
+
+                <label>
+                    Business Name
+                    <input type="text" name="business"
+                        title="Enter your business name"
+                        autocomplete="organization" required>
+                </label>
+
+                <label>
+                    Membership Level
+                    <select name="membership" title="Select your membership level">
+                        <option value="np">Non-Profit Membership</option>
+                        <option value="bronze">Bronze Membership</option>
+                        <option value="silver">Silver Membership</option>
+                        <option value="gold">Gold Membership</option>
+                    </select>
+                </label>
+
+                <label>
+                    Business Description
+                    <textarea name="description"
+                        title="Describe your business"></textarea>
+                </label>
+
+                <input type="hidden" name="timestamp" id="timestamp">
+
+                <input type="submit" value="Apply for Membership">
+
+            </form>
+        </section>
+        <section class="membership-levels">
+            <h2>Membership Levels</h2>
+
+            <div class="membership-card">
+                <h3>Non-Profit Membership</h3>
+                <button type="button" id="np-button">Learn More</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Bronze Membership</h3>
+                <button type="button" id="bronze-button">Learn More</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Silver Membership</h3>
+                <button type="button" id="silver-button">Learn More</button>
+            </div>
+
+            <div class="membership-card">
+                <h3>Gold Membership</h3>
+                <button type="button" id="gold-button">Learn More</button>
+            </div>
+        </section>
+    </div>
+    <dialog id="np-modal" aria-labelledby="np-title">
+        <h2 id="np-title">Non-Profit Membership</h2>
+        <p>Free Membership</p>
+        <ul>
+            <li>Business directory listing</li>
+            <li>Community networking</li>
+            <li>Access to chamber events</li>
+        </ul>
+        <button type="button" class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="bronze-modal" aria-labelledby="bronze-title">
+        <h2 id="bronze-title">Bronze Membership</h2>
+        <p>$100 per year</p>
+        <ul>
+            <li>Business directory listing</li>
+            <li>Networking opportunities</li>
+            <li>Event discounts</li>
+        </ul>
+        <button type="button" class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="silver-modal" aria-labelledby="silver-title">
+        <h2 id="silver-title">Silver Membership</h2>
+        <p>$250 per year</p>
+        <ul>
+            <li>All Bronze Membership benefits</li>
+            <li>Business training</li>
+            <li>Advertising opportunities</li>
+        </ul>
+        <button type="button" class="close-modal">Close</button>
+    </dialog>
+
+    <dialog id="gold-modal" aria-labelledby="gold-title">
+        <h2 id="gold-title">Gold Membership</h2>
+        <p>$500 per year</p>
+        <ul>
+            <li>All Silver Membership benefits</li>
+            <li>Homepage spotlight</li>
+            <li>Priority advertising</li>
+            <li>VIP networking events</li>
+        </ul>
+        <button type="button" class="close-modal">Close</button>
+    </dialog>
+</main>
+
+<footer>
+    <div class="footer-contact">
+        <h2>American Fork Chamber of Commerce</h2>
+        <p>American Fork, Utah, USA</p>
+        <p>Email: info@example.com</p>
+    </div>
+
+    <div class="footer-info">
+        <p>WDD 231 | Adrian Bello</p>
+        <p>&copy; <span id="currentyear"></span> American Fork Chamber of Commerce</p>
+        <p id="lastModified"></p>
+    </div>
+</footer>
+
+</body>
+</html>
