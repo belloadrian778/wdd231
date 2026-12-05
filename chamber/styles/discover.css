@@ -1,0 +1,147 @@
+.discover-intro {
+    text-align: center;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+#visit-message {
+    background-color: #0b2d50;
+    color: #ffffff;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Small screens: 320px to 640px */
+
+.discover-grid {
+    display: grid;
+    gap: 20px;
+    padding: 15px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+}
+
+.discover-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "title"
+        "photo"
+        "address"
+        "description"
+        "button";
+    gap: 12px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.discover-card h2 {
+    grid-area: title;
+    color: #0b2d50;
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.discover-card figure {
+    grid-area: photo;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.discover-card address {
+    grid-area: address;
+    font-size: 0.9rem;
+    color: #374151;
+}
+
+.discover-card p {
+    grid-area: description;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.discover-card button {
+    grid-area: button;
+    background-color: #0b2d50;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: end;
+}
+
+.discover-card button:hover {
+    background-color: #c62828;
+}
+
+/* Medium screens: 641px to 1024px */
+
+@media (min-width: 641px) {
+    .discover-card {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo description"
+            "button button";
+    }
+
+    .discover-card img {
+        transition: transform 0.3s ease;
+    }
+}
+
+/* Image hover effect on larger screens only */
+
+@media (min-width: 641px) and (hover: hover) {
+    .discover-card img:hover {
+        transform: scale(1.07);
+    }
+}
+
+/* Large screens: 1025px and above */
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "card1 card2"
+            "card3 card4"
+            "card5 card6"
+            "card7 card8";
+    }
+
+    .discover-card {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo description"
+            "photo button";
+    }
+}

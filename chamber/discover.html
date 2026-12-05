@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Fork Chamber of Commerce | Discover</title>
+    <meta name="description" content="Discover local attractions, parks, historic landmarks, and recreational opportunities in American Fork, Utah.">
+    <meta name="author" content="Adrian Bello">
+
+    <meta property="og:title" content="American Fork Chamber of Commerce | Discover">
+    <meta property="og:description" content="Explore the attractions and natural beauty of American Fork, Utah.">
+    <meta property="og:url" content="https://belloadrian778.github.io/wdd231/chamber/discover.html">
+    <meta property="og:image" content="https://belloadrian778.github.io/wdd231/chamber/images/american-fork.webp">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+    <link rel="stylesheet" href="styles/discover.css">
+
+    <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/favicon.png"
+             alt="American Fork Chamber of Commerce logo"
+             width="64" height="64">
+        <span>American Fork Chamber of Commerce</span>
+    </header>
+
+    <button id="menu-button" type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+        ☰
+    </button>
+
+    <nav id="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="discover.html" aria-current="page">Discover</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Discover American Fork</h1>
+
+        <aside id="visit-message" aria-live="polite"></aside>
+
+        <p class="discover-intro">
+            Explore the natural beauty, historic landmarks,
+            parks, and recreational opportunities in and
+            around American Fork, Utah.
+        </p>
+
+        <div id="discover-cards" class="discover-grid"></div>
+
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <h2>American Fork Chamber of Commerce</h2>
+            <p>American Fork, Utah, USA</p>
+            <p>Email: info@example.com</p>
+        </div>
+
+        <div class="footer-info">
+            <p>WDD 231 | Adrian Bello</p>
+            <p>&copy; <span id="currentyear"></span> American Fork Chamber of Commerce</p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>
