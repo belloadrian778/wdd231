@@ -1,0 +1,123 @@
+
+[
+    {
+        "id": 1,
+        "name": "Classic Cedar Deck",
+        "material": "Wood",
+        "location": "Newton, MA",
+        "size": 320,
+        "description": "A traditional cedar deck with natural wood finishes."
+    },
+    {
+        "id": 2,
+        "name": "Modern Composite Deck",
+        "material": "Composite",
+        "location": "Wellesley, MA",
+        "size": 450,
+        "description": "A spacious, low-maintenance deck with modern railings."
+    },
+    {
+        "id": 3,
+        "name": "Glass Railing Deck",
+        "material": "Wood",
+        "location": "Lexington, MA",
+        "size": 380,
+        "description": "An elevated outdoor space with modern glass railings."
+    },
+    {
+        "id": 4,
+        "name": "Lakeside Wood Deck",
+        "material": "Wood",
+        "location": "Marblehead, MA",
+        "size": 280,
+        "description": "A natural wooden deck with beautiful waterfront views."
+    },
+    {
+        "id": 5,
+        "name": "Outdoor Kitchen Deck",
+        "material": "Composite",
+        "location": "Needham, MA",
+        "size": 520,
+        "description": "A spacious outdoor entertainment area with a built-in kitchen."
+    },
+    {
+        "id": 6,
+        "name": "Sunset Cedar Deck",
+        "material": "Wood",
+        "location": "Concord, MA",
+        "size": 240,
+        "description": "A comfortable cedar deck designed for relaxing evenings."
+    },
+    {
+        "id": 7,
+        "name": "Rooftop Lounge Deck",
+        "material": "Composite",
+        "location": "Brookline, MA",
+        "size": 310,
+        "description": "A contemporary rooftop lounge with built-in seating."
+    },
+    {
+        "id": 8,
+        "name": "Poolside Deck",
+        "material": "PVC",
+        "location": "Weston, MA",
+        "size": 600,
+        "description": "A water-resistant outdoor deck surrounding a swimming pool."
+    },
+    {
+        "id": 9,
+        "name": "Multi-Level Deck",
+        "material": "Wood",
+        "location": "Sudbury, MA",
+        "size": 680,
+        "description": "Multiple outdoor levels for dining, relaxing, and entertaining."
+    },
+    {
+        "id": 10,
+        "name": "Compact Urban Deck",
+        "material": "Composite",
+        "location": "Cambridge, MA",
+        "size": 180,
+        "description": "An efficient outdoor living area for a smaller urban property."
+    },
+    {
+        "id": 11,
+        "name": "Garden Pergola Deck",
+        "material": "Wood",
+        "location": "Arlington, MA",
+        "size": 260,
+        "description": "A wooden deck with a shaded pergola surrounded by garden landscaping."
+    },
+    {
+        "id": 12,
+        "name": "Modern White Deck",
+        "material": "PVC",
+        "location": "Winchester, MA",
+        "size": 340,
+        "description": "A clean and contemporary design with white railings."
+    },
+    {
+        "id": 13,
+        "name": "Outdoor Dining Deck",
+        "material": "Composite",
+        "location": "Belmont, MA",
+        "size": 420,
+        "description": "An outdoor dining area with a pergola and space for entertaining."
+    },
+    {
+        "id": 14,
+        "name": "Luxury Residential Deck",
+        "material": "Wood",
+        "location": "Waltham, MA",
+        "size": 580,
+        "description": "An elegant residential deck with integrated lighting and comfortable seating."
+    },
+    {
+        "id": 15,
+        "name": "Premium Outdoor Retreat",
+        "material": "Composite",
+        "location": "Boston, MA",
+        "size": 750,
+        "description": "An expansive outdoor living area with multiple seating spaces."
+    }
+]

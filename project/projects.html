@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New England Custom Decks | Projects</title>
+    <meta name="description" content="Explore custom deck designs, materials, and renovation ideas for New England homes.">
+    <meta name="author" content="Adrian Bello">
+
+    <meta property="og:title" content="New England Custom Decks | Projects">
+    <meta property="og:description" content="Explore our collection of custom deck designs.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/main.css">
+
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/projects.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            New England Custom Decks
+        </a>
+
+        <button id="menu-button" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Deck Project Ideas</h1>
+            <p>Explore different deck styles, materials, and outdoor living possibilities.</p>
+        </section>
+
+        <section class="projects-section">
+            <h2>Explore Deck Designs</h2>
+
+            <div class="filters">
+                <label for="material-filter">Filter by material:</label>
+
+                <select id="material-filter">
+                    <option value="all">All Materials</option>
+                    <option value="Wood">Wood</option>
+                    <option value="Composite">Composite</option>
+                    <option value="PVC">PVC</option>
+                </select>
+            </div>
+
+            <p id="project-status" aria-live="polite"></p>
+
+            <div id="project-grid" class="project-grid"></div>
+        </section>
+
+        <dialog id="project-modal" aria-labelledby="modal-title">
+            <button id="close-modal" aria-label="Close project details">
+                &times;
+            </button>
+
+            <h2 id="modal-title">Project Details</h2>
+            <div id="modal-content"></div>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> New England Custom Decks</p>
+        <p>Greater Boston, Massachusetts</p>
+        <p>Adrian Bello | WDD 231</p>
+        <a href="attributions.html">Attributions</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New England Custom Decks | Contact</title>
+    <meta name="description" content="Request a quote for your custom deck construction or renovation project in Greater Boston.">
+    <meta name="author" content="Adrian Bello">
+
+    <meta property="og:title" content="New England Custom Decks | Contact">
+    <meta property="og:description" content="Contact us to plan your next outdoor living project.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/main.css">
+
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            New England Custom Decks
+        </a>
+
+        <button id="menu-button" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Request a Quote</h1>
+            <p>Tell us about your next outdoor living project.</p>
+        </section>
+
+        <div class="contact-grid">
+            <section class="contact-info">
+                <h2>Let's Plan Your Project</h2>
+
+                <p>Whether you are building a new deck or renovating an existing one, we can help you explore the right options for your home.</p>
+
+                <h3>Service Area</h3>
+                <p>Greater Boston, Massachusetts</p>
+
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Custom deck construction</li>
+                    <li>Deck renovation</li>
+                    <li>Composite decking</li>
+                    <li>Railings and stairs</li>
+                </ul>
+            </section>
+
+            <section class="form-section">
+                <h2>Project Information</h2>
+
+                <form action="thankyou.html" method="get">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" name="first"
+                        autocomplete="given-name" required>
+
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" name="last"
+                        autocomplete="family-name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        autocomplete="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                        autocomplete="tel" required>
+
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city"
+                        autocomplete="address-level2" required>
+
+                    <label for="service">Project Type</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="New Deck">New Deck</option>
+                        <option value="Deck Renovation">Deck Renovation</option>
+                        <option value="Composite Decking">Composite Decking</option>
+                        <option value="Railings and Stairs">Railings and Stairs</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="details">Project Details</label>
+                    <textarea id="details" name="details" rows="5" required></textarea>
+
+                    <button class="button" type="submit">
+                        Submit Request
+                    </button>
+                </form>
+
+                <p>This is a demonstration website. Form submissions are not sent to a business.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> New England Custom Decks</p>
+        <p>Greater Boston, Massachusetts</p>
+        <p>Adrian Bello | WDD 231</p>
+        <a href="attributions.html">Attributions</a>
+    </footer>
+</body>
+</html>
